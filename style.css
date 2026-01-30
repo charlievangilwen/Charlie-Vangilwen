@@ -1,0 +1,78 @@
+/* ------------------------
+   Style global de la page
+------------------------ */
+body {
+    font-family: 'Arial', sans-serif; /* Police du texte */
+    background-color: #f0f0f0;       /* Couleur de fond */
+    color: #333333;                  /* Couleur du texte */
+    margin: 0;
+    padding: 0;
+}
+
+/* ------------------------
+   Style pour les titres
+------------------------ */
+h1, h2, h3 {
+    color: #2c3e50; /* Couleur des titres */
+    text-align: center; /* Centrer les titres */
+    margin-top: 20px;
+}
+
+/* ------------------------
+   Style pour les paragraphes
+------------------------ */
+p {
+    line-height: 1.6;       /* Hauteur de ligne */
+    margin: 15px 20px;      /* Marges autour des paragraphes */
+}
+
+/* ------------------------
+   Style pour les liens
+------------------------ */
+a {
+    color: #3498db;         /* Couleur des liens */
+    text-decoration: none;  /* Supprime le soulignement */
+}
+
+a:hover {
+    text-decoration: underline; /* Soulignement au survol */
+}
+
+/* ------------------------
+   Style pour les boutons
+------------------------ */
+button {
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #c0392b;
+}
+
+/* ------------------------
+   Style pour les images
+------------------------ */
+img {
+    max-width: 100%; /* Ne dépasse pas la largeur du conteneur */
+    height: auto;
+    display: block;
+    margin: 0 auto; /* Centrer l'image */
+}
+
+/* ------------------------
+   Style pour le footer
+------------------------ */
+footer {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
